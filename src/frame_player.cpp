@@ -90,7 +90,7 @@ namespace rerun_vrs {
                     frame->getBuffer(),
                     {frame->getWidth(), frame->getHeight()},
                     color_model,
-                    rerun::datatypes::ChannelDatatype::U8
+                    rerun::ChannelDatatype::U8
                 )
             );
         } else {

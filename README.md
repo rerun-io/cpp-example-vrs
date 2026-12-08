@@ -16,7 +16,7 @@ You can download a sample `.vrs` file from <https://www.projectaria.com/datasets
 
 
 ## Compile and run using `pixi`
-The easiest way to get started is to install [pixi](https://prefix.dev/docs/pixi/overview).
+The easiest way to get started is to install [pixi](https://pixi.sh).
 
 The pixi environment described in `pixi.toml` contains all of the dependencies, including the rerun viewer,
 allowing you to run the example with a single command:

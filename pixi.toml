@@ -9,7 +9,7 @@
 # Use `pixi task list` to list the available tasks,
 # and `pixi run TASK` to run it (e.g. `pixi run example`).
 
-[project]
+[workspace]
 name = "rerun_cpp_example_vrs"
 authors = ["rerun.io <opensource@rerun.io>"]
 channels = ["conda-forge"]

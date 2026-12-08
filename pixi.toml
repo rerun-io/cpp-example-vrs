@@ -4,12 +4,12 @@
 # Pixi is not required for rerun, but it is a convenient way to install the
 # dependencies required for this example.
 #
-# https://prefix.dev/docs/pixi/overview
+# https://pixi.sh
 #
 # Use `pixi task list` to list the available tasks,
 # and `pixi run TASK` to run it (e.g. `pixi run example`).
 
-[project]
+[workspace]
 name = "rerun_cpp_example_vrs"
 authors = ["rerun.io <opensource@rerun.io>"]
 channels = ["conda-forge"]
@@ -79,8 +79,10 @@ libjpeg-turbo = "2.1.4.*"
 libpng = "1.6.39.*"
 lz4 = "4.3.2.*"
 portaudio = "19.6.0.*"
+# Installs the Rerun Viewer, so `spawn()` can find it:
+rerun-sdk = "0.45.0.*"
 xxhash = "0.8.2.*"
-zlib = "1.2.13.*"
+zlib = "1.3.*"
 
 # Python stuff:
 mypy = "1.14.1.*"
